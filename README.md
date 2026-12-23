@@ -12,7 +12,7 @@ call.
 ## Install
 
 ```sh
-npm install @bounded-systems/audit-context
+npx jsr add @bounded-systems/audit-context
 ```
 
 ## Usage
