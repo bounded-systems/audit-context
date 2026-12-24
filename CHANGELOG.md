@@ -1,5 +1,11 @@
 # @bounded-systems/audit-context
 
+## 0.2.1
+
+### Patch Changes
+
+- fed6789: Document the full public API. No code change.
+
 ## 0.2.0
 
 ### Minor Changes
