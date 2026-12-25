@@ -26,7 +26,7 @@ import {
 } from "@bounded-systems/audit-context";
 
 // Establish attribution for the dynamic extent of a call.
-await withGhTruthReason("verified-owner", async () => {
+withGhTruthReason("drift-comparator", () => {
   // any gh call in here reads the context for its audit record
   const ctx = getAuditRuntimeContext();
 });
